@@ -1,0 +1,20 @@
+[
+    {
+        "icao24": "abc123abc123abc123abc123",
+        "callsign": "SU123",
+        "origin_country": "Russia",
+        "longitude": 30.0,
+        "latitude": 60.0,
+        "altitude": 10000.0,
+        "velocity": 800.0
+    },
+    {
+        "icao24": "780fda",
+        "callsign": "CCA907",
+        "origin_country": "China",
+        "longitude": 90.1874,
+        "latitude": 56.0046,
+        "altitude": 10363.2,
+        "velocity": 226.94
+    }
+]
