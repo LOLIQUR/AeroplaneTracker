@@ -1,5 +1,5 @@
-from src.aeroplanes_api import AeroplanesAPI
 from src.aeroplane import Aeroplane
+from src.aeroplanes_api import AeroplanesAPI
 from src.json_saver import JSONSaver
 
 
@@ -36,7 +36,7 @@ def user_interaction():
                                 longitude=data["longitude"],
                                 latitude=data["latitude"],
                                 altitude=data["altitude"],
-                                velocity=data["velocity"]
+                                velocity=data["velocity"],
                             )
                             aeroplanes.append(aeroplane)
                             saver.add_aeroplane(aeroplane)
@@ -52,7 +52,8 @@ def user_interaction():
                 all_aeroplanes = []
                 # Загружаем все сохранённые самолёты (простейший способ — читать файл)
                 import json
-                with open("data/aeroplanes.json", "r", encoding='utf-8') as f:
+
+                with open("data/aeroplanes.json", "r", encoding="utf-8") as f:
                     data = json.load(f)
                 for item in data:
                     all_aeroplanes.append(Aeroplane(**item))

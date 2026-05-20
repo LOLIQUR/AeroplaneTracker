@@ -16,5 +16,32 @@
         "latitude": 56.0046,
         "altitude": 10363.2,
         "velocity": 226.94
+    },
+    {
+        "icao24": "abc123abc123abc123abc123",
+        "callsign": "SU123",
+        "origin_country": "Russia",
+        "longitude": 100,
+        "latitude": 60,
+        "altitude": 10000,
+        "velocity": 800
+    },
+    {
+        "icao24": "abc123abc123abc123abc123",
+        "callsign": "SU123",
+        "origin_country": "Russia",
+        "longitude": 100,
+        "latitude": 60,
+        "altitude": 10000,
+        "velocity": 800
+    },
+    {
+        "icao24": "abc123abc123abc123abc123",
+        "callsign": "SU123",
+        "origin_country": "Russia",
+        "longitude": 100,
+        "latitude": 60,
+        "altitude": 10000,
+        "velocity": 800
     }
 ]

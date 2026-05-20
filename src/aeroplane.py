@@ -1,8 +1,16 @@
 class Aeroplane:
     """Класс для представления самолёта с валидацией и сравнением."""
 
-    def __init__(self, icao24: str, callsign: str, origin_country: str,
-                 longitude: float, latitude: float, altitude: float, velocity: float):
+    def __init__(
+        self,
+        icao24: str,
+        callsign: str,
+        origin_country: str,
+        longitude: float,
+        latitude: float,
+        altitude: float,
+        velocity: float,
+    ):
         """
         Инициализация самолёта.
         """
@@ -54,4 +62,8 @@ class Aeroplane:
         return self.icao24 == other.icao24
 
     def __repr__(self):
-        return f"Aeroplane(icao24={self.icao24}, callsign={self.callsign}, origin_country={self.origin_country}, altitude={self.altitude}, velocity={self.velocity})"
+        return (
+            f"Aeroplane(icao24={self.icao24}, callsign={self.callsign}, "
+            f"origin_country={self.origin_country}, altitude={self.altitude}, "
+            f"velocity={self.velocity})"
+        )

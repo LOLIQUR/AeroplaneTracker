@@ -1,6 +1,7 @@
 import json
 import os
 from typing import List
+
 from src.abstract_saver import AbstractSaver
 from src.aeroplane import Aeroplane
 
@@ -12,15 +13,15 @@ class JSONSaver(AbstractSaver):
         self.filename = filename
         os.makedirs(os.path.dirname(self.filename), exist_ok=True)
         if not os.path.exists(self.filename):
-            with open(self.filename, 'w', encoding='utf-8') as f:
+            with open(self.filename, "w", encoding="utf-8") as f:
                 json.dump([], f)
 
     def _load_data(self) -> List[dict]:
-        with open(self.filename, 'r', encoding='utf-8') as f:
+        with open(self.filename, "r", encoding="utf-8") as f:
             return json.load(f)
 
     def _save_data(self, data: List[dict]) -> None:
-        with open(self.filename, 'w', encoding='utf-8') as f:
+        with open(self.filename, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=4)
 
     def add_aeroplane(self, aeroplane: Aeroplane) -> None:

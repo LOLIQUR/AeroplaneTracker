@@ -1,5 +1,7 @@
+from typing import Any, Dict, List
+
 import requests
-from typing import List, Dict, Any
+
 from src.abstract_api import AbstractAPI
 
 
@@ -33,7 +35,7 @@ class AeroplanesAPI(AbstractAPI):
             "lamin": bounds[0],  # южная широта
             "lamax": bounds[1],  # северная широта
             "lomin": bounds[2],  # западная долгота
-            "lomax": bounds[3]   # восточная долгота
+            "lomax": bounds[3],  # восточная долгота
         }
         try:
             response = requests.get(url, params=params)
@@ -51,7 +53,7 @@ class AeroplanesAPI(AbstractAPI):
                     "longitude": state[5],
                     "latitude": state[6],
                     "altitude": state[7] if state[7] is not None else 0.0,
-                    "velocity": state[9] if state[9] is not None else 0.0
+                    "velocity": state[9] if state[9] is not None else 0.0,
                 }
                 result.append(aeroplane)
             return result
